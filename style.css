@@ -1,0 +1,102 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: "Pretendard", "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  color: #222;
+  line-height: 1.7;
+  background: #fff;
+}
+
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; display: block; }
+
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+
+/* 상단 */
+header {
+  position: sticky; top: 0; z-index: 10;
+  background: #fff; border-bottom: 1px solid #e5e5e5;
+}
+header .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+.logo { font-size: 20px; font-weight: 700; color: #1f3a5f; }
+nav a { margin-left: 24px; font-size: 15px; color: #444; }
+nav a:hover, nav a.on { color: #1f3a5f; font-weight: 600; }
+.tel-btn { display: none; }
+
+/* 첫 화면 */
+.hero {
+  background: linear-gradient(90deg, rgba(20, 35, 60, 0.85) 0%, rgba(20, 35, 60, 0.55) 50%, rgba(20, 35, 60, 0.2) 100%),
+              url("images/hero.jpg") center / cover no-repeat #1f3a5f;
+  color: #fff; padding: 120px 0;
+}
+.hero .label { font-size: 13px; letter-spacing: 2px; opacity: 0.8; }
+.hero h1 { font-size: 36px; margin: 12px 0 16px; line-height: 1.4; }
+.hero p { max-width: 560px; opacity: 0.9; }
+.btns { margin-top: 28px; }
+.btn { display: inline-block; padding: 12px 24px; border: 1px solid #fff; margin-right: 8px; font-size: 15px; }
+.btn.fill { background: #fff; color: #1f3a5f; }
+.btn.dark { border-color: #1f3a5f; color: #1f3a5f; }
+
+/* 사진 자리 */
+.photo {
+  background: #eceff3; color: #888; font-size: 14px;
+  display: flex; align-items: center; justify-content: center;
+  aspect-ratio: 4 / 3;
+}
+
+/* 섹션 */
+section { padding: 70px 0; }
+section.gray { background: #f6f7f9; }
+h2 { font-size: 26px; margin-bottom: 8px; color: #1f3a5f; }
+.sub { color: #666; margin-bottom: 32px; }
+
+.grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.grid.col3 { grid-template-columns: repeat(3, 1fr); }
+.grid.col2 { grid-template-columns: repeat(2, 1fr); }
+
+.card { background: #fff; border: 1px solid #e5e5e5; }
+.card .txt { padding: 18px; }
+.card .num { font-size: 13px; color: #1f3a5f; font-weight: 700; }
+.card h3 { font-size: 18px; margin: 4px 0 8px; }
+.card p { font-size: 14px; color: #555; }
+
+.point { border-top: 2px solid #1f3a5f; padding-top: 14px; }
+.point h3 { font-size: 17px; margin-bottom: 6px; }
+.point p { font-size: 14px; color: #555; }
+
+table { width: 100%; border-collapse: collapse; font-size: 15px; }
+th, td { border-bottom: 1px solid #e5e5e5; padding: 12px 10px; text-align: left; }
+th { width: 160px; color: #555; font-weight: 600; background: #f6f7f9; }
+
+.page-title { background: #f6f7f9; padding: 50px 0; border-bottom: 1px solid #e5e5e5; }
+.page-title h1 { font-size: 28px; color: #1f3a5f; }
+
+.detail { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; padding: 40px 0; border-bottom: 1px solid #e5e5e5; }
+.detail:last-child { border-bottom: none; }
+.detail ul { margin: 12px 0 0 18px; color: #555; font-size: 15px; }
+
+.steps { display: flex; gap: 10px; flex-wrap: wrap; }
+.steps span { border: 1px solid #ccd3dc; padding: 8px 14px; font-size: 14px; background: #fff; }
+
+.cta { text-align: center; }
+.cta p { margin-bottom: 20px; color: #555; }
+
+/* 하단 */
+footer { background: #222; color: #aaa; font-size: 14px; padding: 40px 0; }
+footer strong { color: #fff; font-size: 16px; }
+footer .links { margin: 12px 0; }
+footer .links a { margin-right: 16px; }
+
+/* 모바일 */
+@media (max-width: 800px) {
+  header .wrap { height: auto; flex-wrap: wrap; padding-top: 12px; }
+  nav { order: 3; width: 100%; overflow-x: auto; white-space: nowrap; padding: 8px 0; }
+  nav a { margin: 0 16px 0 0; font-size: 14px; }
+  .tel-btn { display: inline-block; background: #1f3a5f; color: #fff; padding: 8px 14px; font-size: 14px; }
+  .hero { padding: 70px 0; background-position: 35% center; }
+  .hero h1 { font-size: 26px; }
+  .grid, .grid.col3, .grid.col2, .detail { grid-template-columns: 1fr; }
+  th { width: 110px; }
+}
+
+.pic { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
